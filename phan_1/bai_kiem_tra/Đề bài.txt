@@ -1,0 +1,5 @@
+*nhập n là giới hạn số
+*nhập n day số đó: VD: 1 2 3 4 5 6
+*đếm số dương, âm, =0 trong day số
+*in ra số lớn nhất, số nhỏ nhất
+*tính tổng số chẵn, tổng số lẻ
